@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="margin-left: 60px;">
+        <h1 style="text-align: center; color: rgb(231, 235, 7);font-size: 40px;">Multiplication in Javascript</h1>
+        
+        <h2>Click calc to see the product of 300 and 49 is : <span id="result"></span> </h2>
+        <button onclick="add()" style="padding: 9px; background-color: green; border-radius: 5px;color: white;">Calc</button>
+        
+        
+        <h2>Click calc to see the product of 20 and 30 : <span id="result2"></span> </h2>
+        <button onclick="sub(30, 20)"
+            style="padding: 9px; background-color: green; border-radius: 5px;color: white;">Calc</button>
+        
+        <h1>Harder math:</h1>
+        
+        <h2>Click calc to see the product of 68.56 and 98.23 is : <span id="result3"></span> </h2>
+        <button onclick="mult()" style="padding: 9px; background-color: green; border-radius: 5px;color: white;">Calc</button>
+        
+        <h2>Click calc to see the product of 0.0234 and 78 is : <span id="result4"></span> </h2>
+        <button onclick="div()" style="padding: 9px; background-color: green; border-radius: 5px;color: white;">Calc</button>
+        
+        
+        <script>
+            function add() {
+                var x = 300
+                var y = 49
+                document.getElementById("result").innerHTML = x + y
+            }
+
+            function sub(a, b) {
+                var sub = a * b
+                document.getElementById("result2").innerHTML = sub
+            }
+
+            function mult() {
+                var x = 68.56
+                var y = 98.23
+                document.getElementById("result3").innerHTML = x * y
+            }
+            function div() {
+                var x = 0.0234
+                var y = 78
+                document.getElementById("result4").innerHTML = x * y
+            }  
+        </script>
+    </div>
+</body>
+</html>
